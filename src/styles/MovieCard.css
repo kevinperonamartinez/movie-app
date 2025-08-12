@@ -1,0 +1,38 @@
+.movie-card {
+  width: 180px;
+  background: #1e1e1e;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  padding: 12px;
+  margin-left: 50px;
+  box-shadow: 0 0 12px rgba(255, 0, 87, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.4s ease;
+}
+
+.movie-card h3 {
+  font-size: 1rem;
+  margin: 0.5rem 0 0.2rem;
+  color: #fff;
+}
+
+.movie-card p {
+  margin: 0;
+  color: #ff7b00;
+  font-weight: bold;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 0, 87, 0.6);
+}
+
+.movie-card:hover img {
+  transform: scale(1.08);
+}
